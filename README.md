@@ -41,7 +41,7 @@ Me gusta aprender nuevas tecnologías, resolver problemas y participar en proyec
 ### Pruebas de software
 - PyTest
 - Pruebas de API REST con Postman
-
+- 
 ---
 
 ## 🚀 Proyectos destacados
@@ -54,7 +54,14 @@ Proyecto académico enfocado en la gestión de cultivos mediante una arquitectur
 - Contenedores con Docker.
 - Construcción y documentación de API REST.
 
-**Repositorio:** [gestion-cultivos-alerts](https://github.com/code-sena/gestion-cultivos-alerts)
+**Repositorio principal:**
+- [Gestión de Cultivos](https://github.com/code-sena/gestion-cultivos)
+
+**Repositorio del microservicio en el que participé:**
+- [Monitoring Service](https://github.com/code-sena/gestion-cultivos-monitoring)
+
+**Otro microservicio en el que participé:**
+- [Alerts Service](https://github.com/code-sena/gestion-cultivos-alerts)
 
 ### 🎵 Musical School
 Sistema de gestión de información musical desarrollado como proyecto práctico.
@@ -63,6 +70,8 @@ Sistema de gestión de información musical desarrollado como proyecto práctico
 - Trabajo con bases de datos.
 - Control de versiones mediante Git y GitHub.
 - Uso de contenedores Docker.
+
+**Repositorio:** [Music School – Auditoría](https://github.com/ivanandrescortesolaya-spec/music-school-auditoria)
 
 ### 🌹 Aroma de Rosas
 Proyecto colaborativo del SENA para desarrollar una tienda virtual de floristería.
@@ -87,6 +96,7 @@ Servicio Nacional de Aprendizaje — SENA
 
 - Variables y Estructuras de Control en Python — SENA.
 - Fundamentos Básicos en Programación Java — SENA.
+- Implementacion de Soluciones de Inteligencia Artificial — SENA.
 
 ---
 
@@ -117,3 +127,4 @@ Busco una oportunidad de **contrato de aprendizaje** en la que pueda aplicar mis
 ---
 
 ⭐ *Aprendiendo, construyendo y mejorando continuamente como desarrollador de software.*
+

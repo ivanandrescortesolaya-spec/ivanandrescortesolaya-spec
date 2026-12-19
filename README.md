@@ -1,71 +1,119 @@
-<!--
-CONFIG
-FULL_NAME: Ivan Andres Cortes Olaya
-GITHUB_USER: ivanandrescortesolaya
-EMAIL: ivanandrescortesolaya@gmail.com
-CODE_SENA_URL: https://github.com/code-sena
--->
+# ¡Hola! Soy Iván Andrés Cortes Olaya 👨‍💻
 
-<h1 align="center">👨‍💻 Ivan Andres Cortes Olaya</h1>
+### Aprendiz de Análisis y Desarrollo de Software | Desarrollador en formación
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ivanandrescortesolaya&label=Profile%20views&style=flat-square&color=brightgreen" alt="Profile views">
-</p>
+Soy estudiante de **Tecnología en Análisis y Desarrollo de Software en el SENA**, interesado en el desarrollo de aplicaciones, la construcción de API REST y el diseño de soluciones tecnológicas.
+
+Me enfoco principalmente en el desarrollo backend con Java, Python y Spring Boot, además de la gestión de bases de datos relacionales y el uso de herramientas de desarrollo y control de versiones.
+
+Me gusta aprender nuevas tecnologías, resolver problemas y participar en proyectos que me permitan fortalecer mis habilidades como desarrollador.
 
 ---
 
-## 📌 Perfil
+## 🛠️ Tecnologías y herramientas
 
-Soy un estudiante apasionado por el desarrollo de software, actualmente en formación como tecnólogo en el SENA. Me interesa el aprendizaje continuo, la resolución de problemas y la creación de soluciones tecnológicas que generen impacto.
+### Lenguajes de programación
+- Java
+- Python
+- JavaScript
+- HTML
+- CSS
+
+### Backend y frameworks
+- Spring Boot
+- FastAPI
+- Node.js
+- Laravel
+
+### Bases de datos
+- PostgreSQL
+- MySQL
+- SQL Server
+
+### Herramientas y tecnologías
+- Git y GitHub
+- Docker
+- Postman
+- Swagger
+- Visual Studio Code
+- Apache NetBeans
+
+### Pruebas de software
+- PyTest
+- Pruebas de API REST con Postman
 
 ---
 
-## 🎓 Formación
+## 🚀 Proyectos destacados
 
-- 📚 Tecnólogo en **Análisis y Desarrollo de Software** (en curso) - SENA  
-- 🕒 Horario de formación: 18:00 a 24:00  
+### 🌱 Gestión de Cultivos
+Proyecto académico enfocado en la gestión de cultivos mediante una arquitectura de microservicios.
+
+- Desarrollo backend con Java y Spring Boot.
+- Gestión de bases de datos PostgreSQL.
+- Contenedores con Docker.
+- Construcción y documentación de API REST.
+
+**Repositorio:** [gestion-cultivos-alerts](https://github.com/code-sena/gestion-cultivos-alerts)
+
+### 🎵 Musical School
+Sistema de gestión de información musical desarrollado como proyecto práctico.
+
+- Creación, consulta y actualización de registros.
+- Trabajo con bases de datos.
+- Control de versiones mediante Git y GitHub.
+- Uso de contenedores Docker.
+
+### 🌹 Aroma de Rosas
+Proyecto colaborativo del SENA para desarrollar una tienda virtual de floristería.
+
+- Desarrollo de las vistas de inicio, catálogo, carrito de compras y detalles del producto.
+- Trabajo colaborativo con Git y GitHub.
+- Desarrollo de interfaces para una experiencia de compra intuitiva.
+
+**Repositorio:** [Sistema de tienda virtual](https://github.com/Sistema-de-tienda-virtual/Sistema-de-tienda-virtual)
 
 ---
 
-## 🚀 Aspiraciones
+## 🎓 Formación académica
 
-Mi objetivo profesional es convertirme en **Ingeniero de Sistemas**, fortaleciendo mis habilidades en programación, desarrollo de aplicaciones y nuevas tecnologías.
+**Tecnología en Análisis y Desarrollo de Software**  
+Servicio Nacional de Aprendizaje — SENA
+
+- Formación iniciada: julio de 2025.
+- Etapa lectiva prevista hasta abril de 2027.
+
+### 📜 Formación complementaria
+
+- Variables y Estructuras de Control en Python — SENA.
+- Fundamentos Básicos en Programación Java — SENA.
 
 ---
 
-## 💻 Habilidades
+## 🎯 Objetivo profesional
 
-- Lenguajes: HTML, CSS, JavaScript (en aprendizaje)
-- Control de versiones: Git y GitHub
-- Bases de datos: Conceptos básicos en SQL
-- Metodologías: Trabajo en equipo y aprendizaje ágil
+Continuar fortaleciendo mis conocimientos en ingeniería de software, desarrollo backend, bases de datos y arquitectura de aplicaciones.
+
+Busco una oportunidad de **contrato de aprendizaje** en la que pueda aplicar mis conocimientos, adquirir experiencia en un entorno empresarial y contribuir al desarrollo de soluciones tecnológicas.
 
 ---
 
-## ⚡ Intereses
+## 📊 Mi actividad en GitHub
 
-- 🏃‍♂️ Deporte y actividad física  
-- 💡 Tecnología e innovación  
-- 📖 Aprendizaje constante  
-- 🤝 Trabajo colaborativo  
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ivanandrescortesolaya&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ivanandrescortesolaya&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 📫 Contacto
 
-- *GitHub:* [@ivanandrescortesolaya](https://github.com/ivanandrescortesolaya)  
-- *Email:* ivanandrescortesolaya@gmail.com  
-- *Organización:* [code-sena](https://github.com/code-sena)
-- *contacto:* +57 3018425275
+- **GitHub:** [@ivanandrescortesolaya](https://github.com/ivanandrescortesolaya)
+- **Correo:** ivanandrescortesolaya@gmail.com
+- **Teléfono:** +57 301 842 5275
+- **Ciudad:** Neiva, Huila — Colombia
+- **Organización:** [code-sena](https://github.com/code-sena)
 
 ---
 
-## 🌱 Actualmente
-
-- Aprendiendo desarrollo web  
-- Mejorando mis habilidades en programación  
-- Trabajando en proyectos personales  
-
----
-
-⭐ *Siempre dispuesto a aprender, mejorar y asumir nuevos retos en el mundo del desarrollo de software.*
+⭐ *Aprendiendo, construyendo y mejorando continuamente como desarrollador de software.*
